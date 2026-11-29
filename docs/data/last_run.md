@@ -1,33 +1,28 @@
 # Last run
 
-- UTC: 2026-11-28T10:50:36Z
+- UTC: 2026-11-29T10:51:54Z
 - Trigger: schedule
 
 ```
 month 2026-10
-  2026-10 2410: 147 notices
-  2026-10 2421: 0 notices
-  2026-10 2423: 0 notices
-  2026-10 2441: 1524 notices
-  2026-10 2443: 1552 notices
-  HTTP 500, waiting 10s (1/6)
-  2026-10 2450: 730 notices
-  2026-10 2451: 2 notices
-  2026-10 2452: 304 notices
-  2026-10 2603: 101 notices
-month 2026-11
-  2026-11 2410: 155 notices
-  2026-11 2421: 0 notices
-  2026-11 2423: 0 notices
-  2026-11 2441: 1394 notices
-  2026-11 2443: 1451 notices
-  2026-11 2450: 607 notices
-  2026-11 2451: 1 notices
-  2026-11 2452: 356 notices
-  2026-11 2603: 97 notices
-office addresses: {'office_points': 678, 'notices_at_office_points': 56922, 'share_at_office_points': 0.1843, 'notices_without_point_field': 0}
-published: 360 weeks, 308916 notices, 186515 events
-constituencies: 632 seats, 9 quarters
+  network/parse error JSONDecodeError('Expecting value: line 1 column 1 (char 0)'), waiting 10s (1/6)
+  network/parse error JSONDecodeError('Expecting value: line 1 column 1 (char 0)'), waiting 20s (2/6)
+  network/parse error JSONDecodeError('Expecting value: line 1 column 1 (char 0)'), waiting 40s (3/6)
+  network/parse error JSONDecodeError('Expecting value: line 1 column 1 (char 0)'), waiting 80s (4/6)
+  network/parse error JSONDecodeError('Expecting value: line 1 column 1 (char 0)'), waiting 160s (5/6)
+  network/parse error JSONDecodeError('Expecting value: line 1 column 1 (char 0)'), waiting 300s (6/6)
+Traceback (most recent call last):
+  File "/home/runner/work/appointed-data/appointed-data/pipeline/build.py", line 635, in <module>
+    main()
+  File "/home/runner/work/appointed-data/appointed-data/pipeline/build.py", line 607, in main
+    rows, totals, geo = fetch_month(ms, me, geo)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/appointed-data/appointed-data/pipeline/build.py", line 216, in fetch_month
+    ents, t = entries_of(http(GAZETTE + "?" + urllib.parse.urlencode(q)))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/appointed-data/appointed-data/pipeline/build.py", line 103, in http
+    raise RuntimeError(f"giving up on {url}")
+RuntimeError: giving up on https://www.thegazette.co.uk/all-notices/notice/data.json?noticetypes=2410&edition=London&start-publish-date=2026-10-01&end-publish-date=2026-10-31&results-page-size=100&results-page=1&sort-by=oldest-date
 official: company-insolvencies-october-2026, 82 months; reconciled 246 component-months
   ADM: {'months_compared_since_apr_2022': 55, 'ratio_mean': 1.022, 'ratio_sd': 0.16, 'ratio_min': 0.665, 'ratio_max': 1.495, 'share_of_months_within_10pct_of_mean': 0.545, 'corr_monthly_changes': 0.643, 'corr_3month_changes': 0.786, 'latest_month': '2026-10', 'latest_ratio': 1.124}
   CVL: {'months_compared_since_apr_2022': 55, 'ratio_mean': 1.022, 'ratio_sd': 0.107, 'ratio_min': 0.756, 'ratio_max': 1.281, 'share_of_months_within_10pct_of_mean': 0.691, 'corr_monthly_changes': 0.477, 'corr_3month_changes': 0.558, 'latest_month': '2026-10', 'latest_ratio': 1.141}
