@@ -3102,13 +3102,13 @@ week_start,component,nation,region,count
 2021-04-26,ADM_TO_CVL,England and Wales,Yorkshire and The Humber,1
 2021-04-26,CVL,England and Wales,East Midlands,11
 2021-04-26,CVL,England and Wales,East of England,14
-2021-04-26,CVL,England and Wales,London,33
+2021-04-26,CVL,England and Wales,London,32
 2021-04-26,CVL,England and Wales,North East,1
 2021-04-26,CVL,England and Wales,North West,19
 2021-04-26,CVL,England and Wales,Scotland,2
 2021-04-26,CVL,England and Wales,South East,18
 2021-04-26,CVL,England and Wales,South West,6
-2021-04-26,CVL,England and Wales,Unknown,78
+2021-04-26,CVL,England and Wales,Unknown,79
 2021-04-26,CVL,England and Wales,Wales,7
 2021-04-26,CVL,England and Wales,West Midlands,13
 2021-04-26,CVL,England and Wales,Yorkshire and The Humber,10
@@ -3861,9 +3861,9 @@ week_start,component,nation,region,count
 2021-09-06,CVL,England and Wales,London,43
 2021-09-06,CVL,England and Wales,North East,8
 2021-09-06,CVL,England and Wales,North West,24
-2021-09-06,CVL,England and Wales,South East,26
+2021-09-06,CVL,England and Wales,South East,25
 2021-09-06,CVL,England and Wales,South West,15
-2021-09-06,CVL,England and Wales,Unknown,117
+2021-09-06,CVL,England and Wales,Unknown,118
 2021-09-06,CVL,England and Wales,Wales,9
 2021-09-06,CVL,England and Wales,West Midlands,16
 2021-09-06,CVL,England and Wales,Yorkshire and The Humber,28
@@ -4233,12 +4233,12 @@ week_start,component,nation,region,count
 2021-11-08,ADM_TO_CVL,England and Wales,Yorkshire and The Humber,1
 2021-11-08,CVL,England and Wales,East Midlands,9
 2021-11-08,CVL,England and Wales,East of England,25
-2021-11-08,CVL,England and Wales,London,35
+2021-11-08,CVL,England and Wales,London,34
 2021-11-08,CVL,England and Wales,North East,6
 2021-11-08,CVL,England and Wales,North West,25
 2021-11-08,CVL,England and Wales,South East,19
 2021-11-08,CVL,England and Wales,South West,15
-2021-11-08,CVL,England and Wales,Unknown,107
+2021-11-08,CVL,England and Wales,Unknown,108
 2021-11-08,CVL,England and Wales,Wales,7
 2021-11-08,CVL,England and Wales,West Midlands,30
 2021-11-08,CVL,England and Wales,Yorkshire and The Humber,21
@@ -4927,13 +4927,13 @@ week_start,component,nation,region,count
 2022-02-21,ADM_TO_CVL,England and Wales,Yorkshire and The Humber,1
 2022-02-21,CVL,England and Wales,East Midlands,15
 2022-02-21,CVL,England and Wales,East of England,24
-2022-02-21,CVL,England and Wales,London,47
+2022-02-21,CVL,England and Wales,London,46
 2022-02-21,CVL,England and Wales,North East,6
 2022-02-21,CVL,England and Wales,North West,29
 2022-02-21,CVL,England and Wales,Scotland,1
 2022-02-21,CVL,England and Wales,South East,32
 2022-02-21,CVL,England and Wales,South West,20
-2022-02-21,CVL,England and Wales,Unknown,177
+2022-02-21,CVL,England and Wales,Unknown,178
 2022-02-21,CVL,England and Wales,Wales,12
 2022-02-21,CVL,England and Wales,West Midlands,38
 2022-02-21,CVL,England and Wales,Yorkshire and The Humber,28
@@ -6675,12 +6675,12 @@ week_start,component,nation,region,count
 2022-10-17,MEMO_DIS,England and Wales,Unknown,8
 2022-10-17,PET,England and Wales,East Midlands,3
 2022-10-17,PET,England and Wales,East of England,7
-2022-10-17,PET,England and Wales,London,23
+2022-10-17,PET,England and Wales,London,22
 2022-10-17,PET,England and Wales,North East,2
 2022-10-17,PET,England and Wales,North West,10
 2022-10-17,PET,England and Wales,South East,8
 2022-10-17,PET,England and Wales,South West,2
-2022-10-17,PET,England and Wales,Unknown,26
+2022-10-17,PET,England and Wales,Unknown,27
 2022-10-17,PET,England and Wales,Wales,2
 2022-10-17,PET,England and Wales,West Midlands,10
 2022-10-17,PET,England and Wales,Yorkshire and The Humber,3
@@ -6852,12 +6852,12 @@ week_start,component,nation,region,count
 2022-11-07,PET,Scotland,Scotland,11
 2022-11-07,WUO,England and Wales,East Midlands,2
 2022-11-07,WUO,England and Wales,East of England,6
-2022-11-07,WUO,England and Wales,London,15
+2022-11-07,WUO,England and Wales,London,14
 2022-11-07,WUO,England and Wales,North East,1
 2022-11-07,WUO,England and Wales,North West,7
 2022-11-07,WUO,England and Wales,South East,6
 2022-11-07,WUO,England and Wales,South West,2
-2022-11-07,WUO,England and Wales,Unknown,15
+2022-11-07,WUO,England and Wales,Unknown,16
 2022-11-07,WUO,England and Wales,Wales,2
 2022-11-07,WUO,England and Wales,West Midlands,12
 2022-11-07,WUO,England and Wales,Yorkshire and The Humber,2
@@ -7973,9 +7973,9 @@ week_start,component,nation,region,count
 2023-04-10,CVL,England and Wales,North East,4
 2023-04-10,CVL,England and Wales,North West,39
 2023-04-10,CVL,England and Wales,Scotland,2
-2023-04-10,CVL,England and Wales,South East,43
+2023-04-10,CVL,England and Wales,South East,40
 2023-04-10,CVL,England and Wales,South West,21
-2023-04-10,CVL,England and Wales,Unknown,143
+2023-04-10,CVL,England and Wales,Unknown,146
 2023-04-10,CVL,England and Wales,Wales,9
 2023-04-10,CVL,England and Wales,West Midlands,36
 2023-04-10,CVL,England and Wales,Yorkshire and The Humber,27
@@ -8804,12 +8804,12 @@ week_start,component,nation,region,count
 2023-07-24,MEMO_DIS,Scotland,Scotland,1
 2023-07-24,PET,England and Wales,East Midlands,5
 2023-07-24,PET,England and Wales,East of England,8
-2023-07-24,PET,England and Wales,London,30
+2023-07-24,PET,England and Wales,London,29
 2023-07-24,PET,England and Wales,North East,6
 2023-07-24,PET,England and Wales,North West,8
 2023-07-24,PET,England and Wales,South East,18
 2023-07-24,PET,England and Wales,South West,5
-2023-07-24,PET,England and Wales,Unknown,25
+2023-07-24,PET,England and Wales,Unknown,26
 2023-07-24,PET,England and Wales,Wales,4
 2023-07-24,PET,England and Wales,West Midlands,10
 2023-07-24,PET,England and Wales,Yorkshire and The Humber,5
@@ -8934,9 +8934,9 @@ week_start,component,nation,region,count
 2023-08-14,ADM,England and Wales,London,1
 2023-08-14,ADM,England and Wales,North East,6
 2023-08-14,ADM,England and Wales,North West,6
-2023-08-14,ADM,England and Wales,South East,13
+2023-08-14,ADM,England and Wales,South East,12
 2023-08-14,ADM,England and Wales,South West,1
-2023-08-14,ADM,England and Wales,Unknown,5
+2023-08-14,ADM,England and Wales,Unknown,6
 2023-08-14,ADM,England and Wales,West Midlands,3
 2023-08-14,ADM,England and Wales,Yorkshire and The Humber,6
 2023-08-14,ADM_TO_CVL,England and Wales,North East,1
@@ -9031,12 +9031,12 @@ week_start,component,nation,region,count
 2023-08-21,PET,Scotland,Scotland,9
 2023-08-21,WUO,England and Wales,East Midlands,3
 2023-08-21,WUO,England and Wales,East of England,6
-2023-08-21,WUO,England and Wales,London,14
+2023-08-21,WUO,England and Wales,London,13
 2023-08-21,WUO,England and Wales,North East,4
 2023-08-21,WUO,England and Wales,North West,7
 2023-08-21,WUO,England and Wales,South East,12
 2023-08-21,WUO,England and Wales,South West,6
-2023-08-21,WUO,England and Wales,Unknown,13
+2023-08-21,WUO,England and Wales,Unknown,14
 2023-08-21,WUO,England and Wales,Wales,1
 2023-08-21,WUO,England and Wales,West Midlands,4
 2023-08-21,WUO,England and Wales,Yorkshire and The Humber,3
@@ -9057,9 +9057,9 @@ week_start,component,nation,region,count
 2023-08-28,CVL,England and Wales,London,45
 2023-08-28,CVL,England and Wales,North East,8
 2023-08-28,CVL,England and Wales,North West,19
-2023-08-28,CVL,England and Wales,South East,28
+2023-08-28,CVL,England and Wales,South East,27
 2023-08-28,CVL,England and Wales,South West,11
-2023-08-28,CVL,England and Wales,Unknown,139
+2023-08-28,CVL,England and Wales,Unknown,140
 2023-08-28,CVL,England and Wales,Wales,7
 2023-08-28,CVL,England and Wales,West Midlands,19
 2023-08-28,CVL,England and Wales,Yorkshire and The Humber,19
@@ -12292,9 +12292,9 @@ week_start,component,nation,region,count
 2024-10-14,CVL,England and Wales,London,30
 2024-10-14,CVL,England and Wales,North East,9
 2024-10-14,CVL,England and Wales,North West,37
-2024-10-14,CVL,England and Wales,South East,32
+2024-10-14,CVL,England and Wales,South East,31
 2024-10-14,CVL,England and Wales,South West,20
-2024-10-14,CVL,England and Wales,Unknown,136
+2024-10-14,CVL,England and Wales,Unknown,137
 2024-10-14,CVL,England and Wales,Wales,6
 2024-10-14,CVL,England and Wales,West Midlands,16
 2024-10-14,CVL,England and Wales,Yorkshire and The Humber,20
@@ -12737,12 +12737,12 @@ week_start,component,nation,region,count
 2024-12-09,PET,Scotland,Scotland,6
 2024-12-09,WUO,England and Wales,East Midlands,4
 2024-12-09,WUO,England and Wales,East of England,5
-2024-12-09,WUO,England and Wales,London,22
+2024-12-09,WUO,England and Wales,London,21
 2024-12-09,WUO,England and Wales,North East,1
 2024-12-09,WUO,England and Wales,North West,8
 2024-12-09,WUO,England and Wales,South East,8
 2024-12-09,WUO,England and Wales,South West,2
-2024-12-09,WUO,England and Wales,Unknown,19
+2024-12-09,WUO,England and Wales,Unknown,20
 2024-12-09,WUO,England and Wales,West Midlands,4
 2024-12-09,WUO,England and Wales,Yorkshire and The Humber,8
 2024-12-09,WUO,Northern Ireland,Northern Ireland,2
@@ -13002,9 +13002,9 @@ week_start,component,nation,region,count
 2025-01-20,CVL,England and Wales,North East,10
 2025-01-20,CVL,England and Wales,North West,23
 2025-01-20,CVL,England and Wales,Scotland,1
-2025-01-20,CVL,England and Wales,South East,14
+2025-01-20,CVL,England and Wales,South East,13
 2025-01-20,CVL,England and Wales,South West,10
-2025-01-20,CVL,England and Wales,Unknown,96
+2025-01-20,CVL,England and Wales,Unknown,97
 2025-01-20,CVL,England and Wales,Wales,4
 2025-01-20,CVL,England and Wales,West Midlands,15
 2025-01-20,CVL,England and Wales,Yorkshire and The Humber,21
@@ -13362,9 +13362,9 @@ week_start,component,nation,region,count
 2025-03-10,CVL,England and Wales,London,32
 2025-03-10,CVL,England and Wales,North East,8
 2025-03-10,CVL,England and Wales,North West,43
-2025-03-10,CVL,England and Wales,South East,40
+2025-03-10,CVL,England and Wales,South East,39
 2025-03-10,CVL,England and Wales,South West,24
-2025-03-10,CVL,England and Wales,Unknown,158
+2025-03-10,CVL,England and Wales,Unknown,159
 2025-03-10,CVL,England and Wales,Wales,10
 2025-03-10,CVL,England and Wales,West Midlands,29
 2025-03-10,CVL,England and Wales,Yorkshire and The Humber,23
@@ -15098,9 +15098,9 @@ week_start,component,nation,region,count
 2025-10-27,PET,England and Wales,London,24
 2025-10-27,PET,England and Wales,North East,1
 2025-10-27,PET,England and Wales,North West,16
-2025-10-27,PET,England and Wales,South East,14
+2025-10-27,PET,England and Wales,South East,13
 2025-10-27,PET,England and Wales,South West,11
-2025-10-27,PET,England and Wales,Unknown,25
+2025-10-27,PET,England and Wales,Unknown,26
 2025-10-27,PET,England and Wales,Wales,1
 2025-10-27,PET,England and Wales,West Midlands,7
 2025-10-27,PET,England and Wales,Yorkshire and The Humber,7
@@ -15659,9 +15659,9 @@ week_start,component,nation,region,count
 2026-01-19,CVL,England and Wales,London,31
 2026-01-19,CVL,England and Wales,North East,6
 2026-01-19,CVL,England and Wales,North West,26
-2026-01-19,CVL,England and Wales,South East,31
+2026-01-19,CVL,England and Wales,South East,30
 2026-01-19,CVL,England and Wales,South West,12
-2026-01-19,CVL,England and Wales,Unknown,80
+2026-01-19,CVL,England and Wales,Unknown,81
 2026-01-19,CVL,England and Wales,Wales,6
 2026-01-19,CVL,England and Wales,West Midlands,16
 2026-01-19,CVL,England and Wales,Yorkshire and The Humber,17
@@ -15728,9 +15728,9 @@ week_start,component,nation,region,count
 2026-01-26,PET,England and Wales,London,24
 2026-01-26,PET,England and Wales,North East,4
 2026-01-26,PET,England and Wales,North West,11
-2026-01-26,PET,England and Wales,South East,17
+2026-01-26,PET,England and Wales,South East,16
 2026-01-26,PET,England and Wales,South West,7
-2026-01-26,PET,England and Wales,Unknown,18
+2026-01-26,PET,England and Wales,Unknown,19
 2026-01-26,PET,England and Wales,Wales,3
 2026-01-26,PET,England and Wales,West Midlands,8
 2026-01-26,PET,England and Wales,Yorkshire and The Humber,6
@@ -15865,9 +15865,9 @@ week_start,component,nation,region,count
 2026-02-16,CVL,England and Wales,North East,6
 2026-02-16,CVL,England and Wales,North West,29
 2026-02-16,CVL,England and Wales,Scotland,1
-2026-02-16,CVL,England and Wales,South East,29
+2026-02-16,CVL,England and Wales,South East,28
 2026-02-16,CVL,England and Wales,South West,18
-2026-02-16,CVL,England and Wales,Unknown,126
+2026-02-16,CVL,England and Wales,Unknown,127
 2026-02-16,CVL,England and Wales,Wales,10
 2026-02-16,CVL,England and Wales,West Midlands,27
 2026-02-16,CVL,England and Wales,Yorkshire and The Humber,27
@@ -15935,9 +15935,9 @@ week_start,component,nation,region,count
 2026-02-23,PET,England and Wales,London,26
 2026-02-23,PET,England and Wales,North East,2
 2026-02-23,PET,England and Wales,North West,10
-2026-02-23,PET,England and Wales,South East,16
+2026-02-23,PET,England and Wales,South East,15
 2026-02-23,PET,England and Wales,South West,5
-2026-02-23,PET,England and Wales,Unknown,26
+2026-02-23,PET,England and Wales,Unknown,27
 2026-02-23,PET,England and Wales,Wales,3
 2026-02-23,PET,England and Wales,West Midlands,5
 2026-02-23,PET,England and Wales,Yorkshire and The Humber,7
@@ -15948,9 +15948,9 @@ week_start,component,nation,region,count
 2026-02-23,WUO,England and Wales,London,13
 2026-02-23,WUO,England and Wales,North East,3
 2026-02-23,WUO,England and Wales,North West,5
-2026-02-23,WUO,England and Wales,South East,8
+2026-02-23,WUO,England and Wales,South East,7
 2026-02-23,WUO,England and Wales,South West,3
-2026-02-23,WUO,England and Wales,Unknown,10
+2026-02-23,WUO,England and Wales,Unknown,11
 2026-02-23,WUO,England and Wales,Wales,1
 2026-02-23,WUO,England and Wales,West Midlands,4
 2026-02-23,WUO,England and Wales,Yorkshire and The Humber,12
@@ -16292,9 +16292,9 @@ week_start,component,nation,region,count
 2026-04-13,CVL,England and Wales,North East,4
 2026-04-13,CVL,England and Wales,North West,30
 2026-04-13,CVL,England and Wales,Scotland,1
-2026-04-13,CVL,England and Wales,South East,32
+2026-04-13,CVL,England and Wales,South East,31
 2026-04-13,CVL,England and Wales,South West,19
-2026-04-13,CVL,England and Wales,Unknown,133
+2026-04-13,CVL,England and Wales,Unknown,134
 2026-04-13,CVL,England and Wales,Wales,13
 2026-04-13,CVL,England and Wales,West Midlands,29
 2026-04-13,CVL,England and Wales,Yorkshire and The Humber,34
@@ -16360,9 +16360,9 @@ week_start,component,nation,region,count
 2026-04-20,PET,England and Wales,London,19
 2026-04-20,PET,England and Wales,North East,3
 2026-04-20,PET,England and Wales,North West,13
-2026-04-20,PET,England and Wales,South East,17
+2026-04-20,PET,England and Wales,South East,16
 2026-04-20,PET,England and Wales,South West,10
-2026-04-20,PET,England and Wales,Unknown,37
+2026-04-20,PET,England and Wales,Unknown,38
 2026-04-20,PET,England and Wales,Wales,3
 2026-04-20,PET,England and Wales,West Midlands,8
 2026-04-20,PET,England and Wales,Yorkshire and The Humber,8
@@ -16657,9 +16657,9 @@ week_start,component,nation,region,count
 2026-06-01,CVL,England and Wales,London,31
 2026-06-01,CVL,England and Wales,North East,9
 2026-06-01,CVL,England and Wales,North West,25
-2026-06-01,CVL,England and Wales,South East,29
+2026-06-01,CVL,England and Wales,South East,28
 2026-06-01,CVL,England and Wales,South West,18
-2026-06-01,CVL,England and Wales,Unknown,129
+2026-06-01,CVL,England and Wales,Unknown,130
 2026-06-01,CVL,England and Wales,Wales,11
 2026-06-01,CVL,England and Wales,West Midlands,22
 2026-06-01,CVL,England and Wales,Yorkshire and The Humber,17
@@ -17042,12 +17042,12 @@ week_start,component,nation,region,count
 2026-07-20,MEMO_DIS,Scotland,Scotland,6
 2026-07-20,PET,England and Wales,East Midlands,6
 2026-07-20,PET,England and Wales,East of England,5
-2026-07-20,PET,England and Wales,London,29
+2026-07-20,PET,England and Wales,London,28
 2026-07-20,PET,England and Wales,North East,4
 2026-07-20,PET,England and Wales,North West,10
 2026-07-20,PET,England and Wales,South East,10
 2026-07-20,PET,England and Wales,South West,14
-2026-07-20,PET,England and Wales,Unknown,34
+2026-07-20,PET,England and Wales,Unknown,35
 2026-07-20,PET,England and Wales,Wales,6
 2026-07-20,PET,England and Wales,West Midlands,11
 2026-07-20,PET,England and Wales,Yorkshire and The Humber,10
@@ -17180,12 +17180,12 @@ week_start,component,nation,region,count
 2026-08-10,ADM_TO_CVL,England and Wales,Unknown,1
 2026-08-10,CVL,England and Wales,East Midlands,22
 2026-08-10,CVL,England and Wales,East of England,25
-2026-08-10,CVL,England and Wales,London,37
+2026-08-10,CVL,England and Wales,London,36
 2026-08-10,CVL,England and Wales,North East,4
 2026-08-10,CVL,England and Wales,North West,35
 2026-08-10,CVL,England and Wales,South East,35
 2026-08-10,CVL,England and Wales,South West,12
-2026-08-10,CVL,England and Wales,Unknown,96
+2026-08-10,CVL,England and Wales,Unknown,97
 2026-08-10,CVL,England and Wales,Wales,6
 2026-08-10,CVL,England and Wales,West Midlands,19
 2026-08-10,CVL,England and Wales,Yorkshire and The Humber,31
@@ -17207,11 +17207,11 @@ week_start,component,nation,region,count
 2026-08-10,PET,Scotland,Scotland,9
 2026-08-10,WUO,England and Wales,East Midlands,3
 2026-08-10,WUO,England and Wales,East of England,6
-2026-08-10,WUO,England and Wales,London,18
+2026-08-10,WUO,England and Wales,London,17
 2026-08-10,WUO,England and Wales,North West,6
 2026-08-10,WUO,England and Wales,South East,10
 2026-08-10,WUO,England and Wales,South West,4
-2026-08-10,WUO,England and Wales,Unknown,17
+2026-08-10,WUO,England and Wales,Unknown,18
 2026-08-10,WUO,England and Wales,Wales,3
 2026-08-10,WUO,England and Wales,West Midlands,11
 2026-08-10,WUO,England and Wales,Yorkshire and The Humber,5
@@ -17503,12 +17503,12 @@ week_start,component,nation,region,count
 2026-09-21,MEMO_DIS,England and Wales,Unknown,4
 2026-09-21,PET,England and Wales,East Midlands,8
 2026-09-21,PET,England and Wales,East of England,7
-2026-09-21,PET,England and Wales,London,33
+2026-09-21,PET,England and Wales,London,32
 2026-09-21,PET,England and Wales,North East,6
 2026-09-21,PET,England and Wales,North West,9
 2026-09-21,PET,England and Wales,South East,10
 2026-09-21,PET,England and Wales,South West,8
-2026-09-21,PET,England and Wales,Unknown,22
+2026-09-21,PET,England and Wales,Unknown,23
 2026-09-21,PET,England and Wales,West Midlands,2
 2026-09-21,PET,England and Wales,Yorkshire and The Humber,5
 2026-09-21,PET,Northern Ireland,Northern Ireland,1
@@ -17666,12 +17666,12 @@ week_start,component,nation,region,count
 2026-10-12,MEMO_DIS,England and Wales,Unknown,7
 2026-10-12,PET,England and Wales,East Midlands,4
 2026-10-12,PET,England and Wales,East of England,6
-2026-10-12,PET,England and Wales,London,20
+2026-10-12,PET,England and Wales,London,19
 2026-10-12,PET,England and Wales,North East,3
 2026-10-12,PET,England and Wales,North West,8
 2026-10-12,PET,England and Wales,South East,17
 2026-10-12,PET,England and Wales,South West,9
-2026-10-12,PET,England and Wales,Unknown,30
+2026-10-12,PET,England and Wales,Unknown,31
 2026-10-12,PET,England and Wales,Wales,4
 2026-10-12,PET,England and Wales,West Midlands,9
 2026-10-12,PET,England and Wales,Yorkshire and The Humber,16
@@ -17776,12 +17776,12 @@ week_start,component,nation,region,count
 2026-10-26,PET,Scotland,Scotland,23
 2026-10-26,WUO,England and Wales,East Midlands,3
 2026-10-26,WUO,England and Wales,East of England,6
-2026-10-26,WUO,England and Wales,London,14
+2026-10-26,WUO,England and Wales,London,12
 2026-10-26,WUO,England and Wales,North East,1
 2026-10-26,WUO,England and Wales,North West,9
 2026-10-26,WUO,England and Wales,South East,10
 2026-10-26,WUO,England and Wales,South West,5
-2026-10-26,WUO,England and Wales,Unknown,23
+2026-10-26,WUO,England and Wales,Unknown,25
 2026-10-26,WUO,England and Wales,Wales,6
 2026-10-26,WUO,England and Wales,West Midlands,11
 2026-10-26,WUO,England and Wales,Yorkshire and The Humber,6
@@ -17872,12 +17872,12 @@ week_start,component,nation,region,count
 2026-11-09,MEMO_DIS,Scotland,Scotland,2
 2026-11-09,PET,England and Wales,East Midlands,3
 2026-11-09,PET,England and Wales,East of England,10
-2026-11-09,PET,England and Wales,London,28
+2026-11-09,PET,England and Wales,London,27
 2026-11-09,PET,England and Wales,North East,4
 2026-11-09,PET,England and Wales,North West,13
 2026-11-09,PET,England and Wales,South East,15
 2026-11-09,PET,England and Wales,South West,7
-2026-11-09,PET,England and Wales,Unknown,24
+2026-11-09,PET,England and Wales,Unknown,25
 2026-11-09,PET,England and Wales,Wales,2
 2026-11-09,PET,England and Wales,West Midlands,6
 2026-11-09,PET,England and Wales,Yorkshire and The Humber,12
@@ -17945,3 +17945,61 @@ week_start,component,nation,region,count
 2026-11-16,WUO,England and Wales,West Midlands,6
 2026-11-16,WUO,England and Wales,Yorkshire and The Humber,4
 2026-11-16,WUO,Northern Ireland,Northern Ireland,1
+2026-11-23,ADM,England and Wales,East Midlands,2
+2026-11-23,ADM,England and Wales,East of England,6
+2026-11-23,ADM,England and Wales,London,8
+2026-11-23,ADM,England and Wales,North East,2
+2026-11-23,ADM,England and Wales,North West,5
+2026-11-23,ADM,England and Wales,Scotland,1
+2026-11-23,ADM,England and Wales,South East,3
+2026-11-23,ADM,England and Wales,South West,3
+2026-11-23,ADM,England and Wales,Unknown,5
+2026-11-23,ADM,England and Wales,Wales,3
+2026-11-23,ADM,England and Wales,Yorkshire and The Humber,2
+2026-11-23,ADM,Scotland,North East,1
+2026-11-23,ADM_TO_CVL,England and Wales,London,1
+2026-11-23,ADM_TO_CVL,England and Wales,South East,1
+2026-11-23,ADM_TO_CVL,England and Wales,Unknown,3
+2026-11-23,ADM_TO_CVL,England and Wales,West Midlands,1
+2026-11-23,ADM_TO_CVL,Northern Ireland,Northern Ireland,1
+2026-11-23,CVL,England and Wales,East Midlands,12
+2026-11-23,CVL,England and Wales,East of England,31
+2026-11-23,CVL,England and Wales,London,35
+2026-11-23,CVL,England and Wales,North East,7
+2026-11-23,CVL,England and Wales,North West,29
+2026-11-23,CVL,England and Wales,South East,39
+2026-11-23,CVL,England and Wales,South West,20
+2026-11-23,CVL,England and Wales,Unknown,129
+2026-11-23,CVL,England and Wales,Wales,8
+2026-11-23,CVL,England and Wales,West Midlands,27
+2026-11-23,CVL,England and Wales,Yorkshire and The Humber,22
+2026-11-23,CVL,Northern Ireland,Northern Ireland,2
+2026-11-23,CVL,Scotland,Scotland,12
+2026-11-23,MEMO_DIS,England and Wales,East of England,1
+2026-11-23,MEMO_DIS,England and Wales,North West,1
+2026-11-23,MEMO_DIS,England and Wales,South East,1
+2026-11-23,MEMO_DIS,England and Wales,Unknown,29
+2026-11-23,PET,England and Wales,East Midlands,10
+2026-11-23,PET,England and Wales,East of England,8
+2026-11-23,PET,England and Wales,London,25
+2026-11-23,PET,England and Wales,North East,1
+2026-11-23,PET,England and Wales,North West,19
+2026-11-23,PET,England and Wales,South East,18
+2026-11-23,PET,England and Wales,South West,6
+2026-11-23,PET,England and Wales,Unknown,30
+2026-11-23,PET,England and Wales,Wales,3
+2026-11-23,PET,England and Wales,West Midlands,9
+2026-11-23,PET,England and Wales,Yorkshire and The Humber,7
+2026-11-23,PET,Scotland,Scotland,25
+2026-11-23,WUO,England and Wales,East Midlands,10
+2026-11-23,WUO,England and Wales,East of England,5
+2026-11-23,WUO,England and Wales,London,19
+2026-11-23,WUO,England and Wales,North East,4
+2026-11-23,WUO,England and Wales,North West,13
+2026-11-23,WUO,England and Wales,South East,18
+2026-11-23,WUO,England and Wales,South West,6
+2026-11-23,WUO,England and Wales,Unknown,19
+2026-11-23,WUO,England and Wales,Wales,1
+2026-11-23,WUO,England and Wales,West Midlands,9
+2026-11-23,WUO,England and Wales,Yorkshire and The Humber,7
+2026-11-23,WUO,Northern Ireland,Northern Ireland,5
