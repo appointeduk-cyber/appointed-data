@@ -1,6 +1,6 @@
 # Last run
 
-- UTC: 2026-12-07T11:55:02Z
+- UTC: 2026-12-08T13:36:46Z
 - Trigger: schedule
 
 ```
@@ -25,17 +25,17 @@ month 2026-11
   2026-11 2452: 389 notices
   2026-11 2603: 97 notices
 month 2026-12
-  2026-12 2410: 39 notices
+  2026-12 2410: 46 notices
   2026-12 2421: 0 notices
   2026-12 2423: 0 notices
-  2026-12 2441: 360 notices
-  2026-12 2443: 372 notices
-  2026-12 2450: 118 notices
+  2026-12 2441: 425 notices
+  2026-12 2443: 441 notices
+  2026-12 2450: 133 notices
   2026-12 2451: 1 notices
   2026-12 2452: 114 notices
-  2026-12 2603: 3 notices
-office addresses: {'office_points': 682, 'notices_at_office_points': 57215, 'share_at_office_points': 0.1845, 'notices_without_point_field': 0}
-published: 362 weeks, 310124 notices, 187278 events
+  2026-12 2603: 4 notices
+office addresses: {'office_points': 682, 'notices_at_office_points': 57245, 'share_at_office_points': 0.1845, 'notices_without_point_field': 0}
+published: 362 weeks, 310281 notices, 187370 events
 constituencies: 632 seats, 9 quarters
 official: company-insolvencies-october-2026, 82 months; reconciled 246 component-months
   ADM: {'months_compared_since_apr_2022': 55, 'ratio_mean': 1.022, 'ratio_sd': 0.16, 'ratio_min': 0.665, 'ratio_max': 1.495, 'share_of_months_within_10pct_of_mean': 0.545, 'corr_monthly_changes': 0.643, 'corr_3month_changes': 0.786, 'latest_month': '2026-10', 'latest_ratio': 1.124}
