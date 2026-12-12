@@ -1,6 +1,6 @@
 {
  "method_version": "2.2",
- "updated_utc": "2026-12-11T18:32:36+00:00",
+ "updated_utc": "2026-12-12T17:08:18+00:00",
  "first_week": "2019-12-30",
  "last_complete_week": "2026-11-30",
  "baseline": {
@@ -60,19 +60,19 @@
   "petitions_baseline_4wk_mean": 472.05
  },
  "quality": {
-  "notices": 310867,
+  "notices": 310881,
   "notices_by_code": {
    "2410": 10580,
    "2421": 4,
-   "2441": 120372,
-   "2443": 124096,
+   "2441": 120373,
+   "2443": 124097,
    "2450": 30533,
    "2451": 115,
-   "2452": 17601,
+   "2452": 17613,
    "2603": 7566
   },
   "notices_by_edition": {
-   "London": 294769,
+   "London": 294783,
    "Edinburgh": 12637,
    "Belfast": 3461
   },
@@ -92,9 +92,9 @@
    "ADM_duplicates": 132,
    "ADM_events": 10448,
    "ADM_notices": 10580,
-   "CVL_duplicates": 31427,
-   "CVL_events": 123878,
-   "CVL_notices": 155305,
+   "CVL_duplicates": 31428,
+   "CVL_events": 123879,
+   "CVL_notices": 155307,
    "MEMO_AR_events": 4,
    "MEMO_AR_notices": 4,
    "MEMO_DIS_duplicates": 1523,
@@ -108,8 +108,8 @@
    "PET_hmrc_unknown": 23941,
    "PET_notices": 30648,
    "WUO_duplicates": 255,
-   "WUO_events": 17346,
-   "WUO_notices": 17601,
+   "WUO_events": 17358,
+   "WUO_notices": 17613,
    "office_notices": 57334,
    "office_points": 682,
    "ADM_notices_per_event": 1.013,
@@ -9287,8 +9287,8 @@
     "rows": 0
    },
    "2441/London": {
-    "gazette_total": 634,
-    "rows": 634
+    "gazette_total": 635,
+    "rows": 635
    },
    "2441/Edinburgh": {
     "gazette_total": 23,
@@ -9299,8 +9299,8 @@
     "rows": 4
    },
    "2443/London": {
-    "gazette_total": 651,
-    "rows": 651
+    "gazette_total": 652,
+    "rows": 652
    },
    "2443/Edinburgh": {
     "gazette_total": 24,
@@ -9335,8 +9335,8 @@
     "rows": 0
    },
    "2452/London": {
-    "gazette_total": 152,
-    "rows": 152
+    "gazette_total": 164,
+    "rows": 164
    },
    "2452/Edinburgh": {
     "gazette_total": 0,
