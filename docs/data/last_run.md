@@ -1,6 +1,6 @@
 # Last run
 
-- UTC: 2026-12-12T17:08:34Z
+- UTC: 2026-12-13T16:22:11Z
 - Trigger: schedule
 
 ```
@@ -32,10 +32,10 @@ month 2026-12
   2026-12 2443: 681 notices
   2026-12 2450: 167 notices
   2026-12 2451: 1 notices
-  2026-12 2452: 168 notices
+  2026-12 2452: 182 notices
   2026-12 2603: 10 notices
 office addresses: {'office_points': 682, 'notices_at_office_points': 57334, 'share_at_office_points': 0.1844, 'notices_without_point_field': 0}
-published: 362 weeks, 310881 notices, 187732 events
+published: 362 weeks, 310895 notices, 187746 events
 constituencies: 632 seats, 9 quarters
 official: company-insolvencies-october-2026, 82 months; reconciled 246 component-months
   ADM: {'months_compared_since_apr_2022': 55, 'ratio_mean': 1.022, 'ratio_sd': 0.16, 'ratio_min': 0.665, 'ratio_max': 1.495, 'share_of_months_within_10pct_of_mean': 0.545, 'corr_monthly_changes': 0.643, 'corr_3month_changes': 0.786, 'latest_month': '2026-10', 'latest_ratio': 1.124}
