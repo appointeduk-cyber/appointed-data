@@ -1,16 +1,16 @@
 {
- "latest_week": "2026-11-30",
- "index": 115.7,
+ "latest_week": "2026-12-07",
+ "index": 115.3,
  "provisional": true,
- "change_vs_4wk_ago": 12.8,
- "change_vs_year_ago": 20.7,
+ "change_vs_4wk_ago": 7.1,
+ "change_vs_year_ago": 22.6,
  "components": {
   "administrations": 121.7,
-  "cvl": 96.0,
-  "winding_up_orders": 146.5
+  "cvl": 96.6,
+  "winding_up_orders": 143.5
  },
- "petitions_index": 118.8,
- "equal_weight": 121.4,
- "plain_count": 104.7,
+ "petitions_index": 99.6,
+ "equal_weight": 120.6,
+ "plain_count": 104.8,
  "holiday_affected": false
 }
