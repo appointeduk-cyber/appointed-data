@@ -1,19 +1,9 @@
 # Last run
 
-- UTC: 2026-12-15T22:00:30Z
+- UTC: 2026-12-16T13:40:11Z
 - Trigger: schedule
 
 ```
-month 2026-10
-  2026-10 2410: 147 notices
-  2026-10 2421: 0 notices
-  2026-10 2423: 0 notices
-  2026-10 2441: 1524 notices
-  2026-10 2443: 1552 notices
-  2026-10 2450: 730 notices
-  2026-10 2451: 2 notices
-  2026-10 2452: 304 notices
-  2026-10 2603: 101 notices
 month 2026-11
   2026-11 2410: 165 notices
   2026-11 2421: 0 notices
@@ -25,17 +15,17 @@ month 2026-11
   2026-11 2452: 389 notices
   2026-11 2603: 97 notices
 month 2026-12
-  2026-12 2410: 88 notices
+  2026-12 2410: 98 notices
   2026-12 2421: 0 notices
   2026-12 2423: 0 notices
-  2026-12 2441: 808 notices
-  2026-12 2443: 830 notices
-  2026-12 2450: 183 notices
+  2026-12 2441: 853 notices
+  2026-12 2443: 873 notices
+  2026-12 2450: 184 notices
   2026-12 2451: 1 notices
-  2026-12 2452: 183 notices
-  2026-12 2603: 18 notices
-office addresses: {'office_points': 682, 'notices_at_office_points': 57380, 'share_at_office_points': 0.1844, 'notices_without_point_field': 0}
-published: 363 weeks, 311228 notices, 187931 events
+  2026-12 2452: 189 notices
+  2026-12 2603: 22 notices
+office addresses: {'office_points': 682, 'notices_at_office_points': 57401, 'share_at_office_points': 0.1844, 'notices_without_point_field': 0}
+published: 363 weeks, 311337 notices, 187995 events
 constituencies: 632 seats, 9 quarters
 official: company-insolvencies-october-2026, 82 months; reconciled 246 component-months
   ADM: {'months_compared_since_apr_2022': 55, 'ratio_mean': 1.022, 'ratio_sd': 0.16, 'ratio_min': 0.665, 'ratio_max': 1.495, 'share_of_months_within_10pct_of_mean': 0.545, 'corr_monthly_changes': 0.643, 'corr_3month_changes': 0.786, 'latest_month': '2026-10', 'latest_ratio': 1.124}
