@@ -1,6 +1,6 @@
 {
  "method_version": "2.2",
- "updated_utc": "2026-12-17T08:42:16+00:00",
+ "updated_utc": "2026-12-18T08:34:33+00:00",
  "first_week": "2019-12-30",
  "last_complete_week": "2026-12-07",
  "baseline": {
@@ -60,58 +60,58 @@
   "petitions_baseline_4wk_mean": 472.05
  },
  "quality": {
-  "notices": 311475,
+  "notices": 311679,
   "notices_by_code": {
-   "2410": 10618,
+   "2410": 10624,
    "2421": 4,
-   "2441": 120615,
-   "2443": 124342,
-   "2450": 30558,
+   "2441": 120699,
+   "2443": 124429,
+   "2450": 30573,
    "2451": 115,
-   "2452": 17642,
-   "2603": 7581
+   "2452": 17651,
+   "2603": 7584
   },
   "notices_by_edition": {
-   "London": 295359,
-   "Edinburgh": 12655,
-   "Belfast": 3461
+   "London": 295545,
+   "Edinburgh": 12668,
+   "Belfast": 3466
   },
   "share_with_company_number": {
-   "2410": 0.9286,
-   "2441": 0.2596,
+   "2410": 0.9287,
+   "2441": 0.2597,
    "2443": 0.9933,
-   "2450": 0.6342,
+   "2450": 0.634,
    "2451": 0.0087,
    "2452": 0.9619,
    "2603": 0.0704,
    "2421": 1.0
   },
-  "share_located_by_map_point": 0.7195,
-  "share_region_unknown": 0.261,
+  "share_located_by_map_point": 0.7194,
+  "share_region_unknown": 0.2611,
   "dedup": {
    "ADM_duplicates": 132,
-   "ADM_events": 10486,
-   "ADM_notices": 10618,
-   "CVL_duplicates": 31523,
-   "CVL_events": 124125,
-   "CVL_notices": 155648,
+   "ADM_events": 10492,
+   "ADM_notices": 10624,
+   "CVL_duplicates": 31569,
+   "CVL_events": 124211,
+   "CVL_notices": 155780,
    "MEMO_AR_events": 4,
    "MEMO_AR_notices": 4,
    "MEMO_DIS_duplicates": 1525,
-   "MEMO_DIS_events": 6056,
-   "MEMO_DIS_notices": 7581,
+   "MEMO_DIS_events": 6059,
+   "MEMO_DIS_notices": 7584,
    "MEMO_REC_events": 0,
    "MEMO_REC_notices": 0,
    "PET_duplicates": 649,
-   "PET_events": 30024,
-   "PET_hmrc_no": 6070,
-   "PET_hmrc_unknown": 23954,
-   "PET_notices": 30673,
+   "PET_events": 30039,
+   "PET_hmrc_no": 6078,
+   "PET_hmrc_unknown": 23961,
+   "PET_notices": 30688,
    "WUO_duplicates": 255,
-   "WUO_events": 17387,
-   "WUO_notices": 17642,
-   "office_notices": 57422,
-   "office_points": 682,
+   "WUO_events": 17396,
+   "WUO_notices": 17651,
+   "office_notices": 57480,
+   "office_points": 683,
    "ADM_notices_per_event": 1.013,
    "CVL_notices_per_event": 1.254,
    "WUO_notices_per_event": 1.015,
@@ -9251,12 +9251,12 @@
   },
   "2026-12": {
    "2410/London": {
-    "gazette_total": 104,
-    "rows": 104
+    "gazette_total": 109,
+    "rows": 109
    },
    "2410/Edinburgh": {
-    "gazette_total": 7,
-    "rows": 7
+    "gazette_total": 8,
+    "rows": 8
    },
    "2410/Belfast": {
     "gazette_total": 2,
@@ -9287,40 +9287,40 @@
     "rows": 0
    },
    "2441/London": {
-    "gazette_total": 874,
-    "rows": 874
+    "gazette_total": 952,
+    "rows": 952
    },
    "2441/Edinburgh": {
-    "gazette_total": 26,
-    "rows": 26
+    "gazette_total": 31,
+    "rows": 31
    },
    "2441/Belfast": {
-    "gazette_total": 4,
-    "rows": 4
-   },
-   "2443/London": {
-    "gazette_total": 894,
-    "rows": 894
-   },
-   "2443/Edinburgh": {
-    "gazette_total": 27,
-    "rows": 27
-   },
-   "2443/Belfast": {
     "gazette_total": 5,
     "rows": 5
    },
+   "2443/London": {
+    "gazette_total": 975,
+    "rows": 975
+   },
+   "2443/Edinburgh": {
+    "gazette_total": 32,
+    "rows": 32
+   },
+   "2443/Belfast": {
+    "gazette_total": 6,
+    "rows": 6
+   },
    "2450/London": {
-    "gazette_total": 167,
-    "rows": 167
+    "gazette_total": 177,
+    "rows": 177
    },
    "2450/Edinburgh": {
-    "gazette_total": 24,
-    "rows": 24
+    "gazette_total": 26,
+    "rows": 26
    },
    "2450/Belfast": {
-    "gazette_total": 1,
-    "rows": 1
+    "gazette_total": 4,
+    "rows": 4
    },
    "2451/London": {
     "gazette_total": 1,
@@ -9335,8 +9335,8 @@
     "rows": 0
    },
    "2452/London": {
-    "gazette_total": 193,
-    "rows": 193
+    "gazette_total": 202,
+    "rows": 202
    },
    "2452/Edinburgh": {
     "gazette_total": 0,
@@ -9347,8 +9347,8 @@
     "rows": 4
    },
    "2603/London": {
-    "gazette_total": 19,
-    "rows": 19
+    "gazette_total": 22,
+    "rows": 22
    },
    "2603/Edinburgh": {
     "gazette_total": 5,
