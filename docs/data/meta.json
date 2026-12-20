@@ -1,6 +1,6 @@
 {
  "method_version": "2.2",
- "updated_utc": "2026-12-19T08:13:16+00:00",
+ "updated_utc": "2026-12-20T08:31:31+00:00",
  "first_week": "2019-12-30",
  "last_complete_week": "2026-12-07",
  "baseline": {
@@ -60,7 +60,7 @@
   "petitions_baseline_4wk_mean": 472.05
  },
  "quality": {
-  "notices": 311803,
+  "notices": 311818,
   "notices_by_code": {
    "2410": 10627,
    "2421": 4,
@@ -68,11 +68,11 @@
    "2443": 124477,
    "2450": 30585,
    "2451": 115,
-   "2452": 17660,
+   "2452": 17675,
    "2603": 7590
   },
   "notices_by_edition": {
-   "London": 295648,
+   "London": 295663,
    "Edinburgh": 12680,
    "Belfast": 3475
   },
@@ -82,7 +82,7 @@
    "2443": 0.9933,
    "2450": 0.6338,
    "2451": 0.0087,
-   "2452": 0.9618,
+   "2452": 0.9619,
    "2603": 0.0704,
    "2421": 1.0
   },
@@ -108,9 +108,9 @@
    "PET_hmrc_unknown": 23971,
    "PET_notices": 30700,
    "WUO_duplicates": 255,
-   "WUO_events": 17405,
-   "WUO_notices": 17660,
-   "office_notices": 57493,
+   "WUO_events": 17420,
+   "WUO_notices": 17675,
+   "office_notices": 57494,
    "office_points": 683,
    "ADM_notices_per_event": 1.013,
    "CVL_notices_per_event": 1.254,
@@ -9335,8 +9335,8 @@
     "rows": 0
    },
    "2452/London": {
-    "gazette_total": 211,
-    "rows": 211
+    "gazette_total": 226,
+    "rows": 226
    },
    "2452/Edinburgh": {
     "gazette_total": 0,
