@@ -18103,3 +18103,58 @@ week_start,component,nation,region,count
 2026-12-07,WUO,England and Wales,West Midlands,5
 2026-12-07,WUO,England and Wales,Yorkshire and The Humber,4
 2026-12-07,WUO,Northern Ireland,Northern Ireland,3
+2026-12-14,ADM,England and Wales,East Midlands,1
+2026-12-14,ADM,England and Wales,East of England,9
+2026-12-14,ADM,England and Wales,London,7
+2026-12-14,ADM,England and Wales,North East,2
+2026-12-14,ADM,England and Wales,North West,3
+2026-12-14,ADM,England and Wales,Scotland,1
+2026-12-14,ADM,England and Wales,South East,5
+2026-12-14,ADM,England and Wales,South West,6
+2026-12-14,ADM,England and Wales,Unknown,4
+2026-12-14,ADM,England and Wales,Wales,1
+2026-12-14,ADM,England and Wales,West Midlands,2
+2026-12-14,ADM,England and Wales,Yorkshire and The Humber,2
+2026-12-14,ADM,Scotland,Scotland,4
+2026-12-14,ADM_TO_CVL,England and Wales,East of England,1
+2026-12-14,ADM_TO_CVL,England and Wales,London,1
+2026-12-14,ADM_TO_CVL,England and Wales,Unknown,4
+2026-12-14,ADM_TO_CVL,England and Wales,West Midlands,1
+2026-12-14,CVL,England and Wales,East Midlands,12
+2026-12-14,CVL,England and Wales,East of England,27
+2026-12-14,CVL,England and Wales,London,58
+2026-12-14,CVL,England and Wales,North East,4
+2026-12-14,CVL,England and Wales,North West,28
+2026-12-14,CVL,England and Wales,Scotland,1
+2026-12-14,CVL,England and Wales,South East,34
+2026-12-14,CVL,England and Wales,South West,26
+2026-12-14,CVL,England and Wales,Unknown,107
+2026-12-14,CVL,England and Wales,Wales,5
+2026-12-14,CVL,England and Wales,West Midlands,38
+2026-12-14,CVL,England and Wales,Yorkshire and The Humber,17
+2026-12-14,CVL,Northern Ireland,Northern Ireland,5
+2026-12-14,CVL,Scotland,Scotland,11
+2026-12-14,MEMO_DIS,England and Wales,South West,1
+2026-12-14,MEMO_DIS,England and Wales,Unknown,15
+2026-12-14,MEMO_DIS,Scotland,Scotland,5
+2026-12-14,PET,England and Wales,East Midlands,1
+2026-12-14,PET,England and Wales,East of England,1
+2026-12-14,PET,England and Wales,London,7
+2026-12-14,PET,England and Wales,North West,2
+2026-12-14,PET,England and Wales,South East,2
+2026-12-14,PET,England and Wales,South West,3
+2026-12-14,PET,England and Wales,Unknown,9
+2026-12-14,PET,England and Wales,West Midlands,2
+2026-12-14,PET,England and Wales,Yorkshire and The Humber,7
+2026-12-14,PET,Northern Ireland,Northern Ireland,4
+2026-12-14,PET,Scotland,Scotland,13
+2026-12-14,WUO,England and Wales,East Midlands,5
+2026-12-14,WUO,England and Wales,East of England,4
+2026-12-14,WUO,England and Wales,London,10
+2026-12-14,WUO,England and Wales,North East,1
+2026-12-14,WUO,England and Wales,North West,9
+2026-12-14,WUO,England and Wales,South East,13
+2026-12-14,WUO,England and Wales,South West,10
+2026-12-14,WUO,England and Wales,Unknown,16
+2026-12-14,WUO,England and Wales,West Midlands,6
+2026-12-14,WUO,England and Wales,Yorkshire and The Humber,3
