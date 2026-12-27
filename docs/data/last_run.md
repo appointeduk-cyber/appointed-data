@@ -1,10 +1,11 @@
 # Last run
 
-- UTC: 2026-12-26T08:54:05Z
+- UTC: 2026-12-27T09:07:10Z
 - Trigger: schedule
 
 ```
 month 2026-11
+  HTTP 503, waiting 10s (1/6)
   2026-11 2410: 165 notices
   2026-11 2421: 0 notices
   2026-11 2423: 0 notices
@@ -22,10 +23,10 @@ month 2026-12
   2026-12 2443: 1426 notices
   2026-12 2450: 261 notices
   2026-12 2451: 1 notices
-  2026-12 2452: 311 notices
+  2026-12 2452: 314 notices
   2026-12 2603: 49 notices
 office addresses: {'office_points': 685, 'notices_at_office_points': 57680, 'share_at_office_points': 0.1845, 'notices_without_point_field': 0}
-published: 364 weeks, 312706 notices, 188822 events
+published: 364 weeks, 312709 notices, 188825 events
 constituencies: 632 seats, 9 quarters
 official: company-insolvencies-november-2026, 83 months; reconciled 249 component-months
   ADM: {'months_compared_since_apr_2022': 56, 'ratio_mean': 1.022, 'ratio_sd': 0.159, 'ratio_min': 0.665, 'ratio_max': 1.495, 'share_of_months_within_10pct_of_mean': 0.554, 'corr_monthly_changes': 0.644, 'corr_3month_changes': 0.78, 'latest_month': '2026-11', 'latest_ratio': 1.013}
