@@ -18156,3 +18156,49 @@ week_start,component,nation,region,count
 2026-12-14,WUO,England and Wales,Unknown,16
 2026-12-14,WUO,England and Wales,West Midlands,6
 2026-12-14,WUO,England and Wales,Yorkshire and The Humber,3
+2026-12-21,ADM,England and Wales,East Midlands,3
+2026-12-21,ADM,England and Wales,East of England,2
+2026-12-21,ADM,England and Wales,London,4
+2026-12-21,ADM,England and Wales,North East,1
+2026-12-21,ADM,England and Wales,North West,7
+2026-12-21,ADM,England and Wales,South East,3
+2026-12-21,ADM,England and Wales,Unknown,2
+2026-12-21,ADM,England and Wales,Wales,1
+2026-12-21,ADM,England and Wales,West Midlands,3
+2026-12-21,ADM,England and Wales,Yorkshire and The Humber,3
+2026-12-21,ADM,Scotland,Scotland,3
+2026-12-21,ADM_TO_CVL,England and Wales,Unknown,2
+2026-12-21,CVL,England and Wales,East Midlands,19
+2026-12-21,CVL,England and Wales,East of England,20
+2026-12-21,CVL,England and Wales,London,48
+2026-12-21,CVL,England and Wales,North East,7
+2026-12-21,CVL,England and Wales,North West,22
+2026-12-21,CVL,England and Wales,South East,40
+2026-12-21,CVL,England and Wales,South West,20
+2026-12-21,CVL,England and Wales,Unknown,104
+2026-12-21,CVL,England and Wales,Wales,12
+2026-12-21,CVL,England and Wales,West Midlands,30
+2026-12-21,CVL,England and Wales,Yorkshire and The Humber,22
+2026-12-21,CVL,Northern Ireland,Northern Ireland,3
+2026-12-21,CVL,Scotland,London,1
+2026-12-21,CVL,Scotland,Scotland,15
+2026-12-21,MEMO_DIS,England and Wales,Scotland,1
+2026-12-21,MEMO_DIS,England and Wales,Unknown,9
+2026-12-21,PET,England and Wales,East Midlands,2
+2026-12-21,PET,England and Wales,East of England,5
+2026-12-21,PET,England and Wales,London,3
+2026-12-21,PET,England and Wales,North West,5
+2026-12-21,PET,England and Wales,South East,3
+2026-12-21,PET,England and Wales,South West,4
+2026-12-21,PET,England and Wales,Unknown,9
+2026-12-21,PET,England and Wales,Wales,1
+2026-12-21,PET,England and Wales,Yorkshire and The Humber,3
+2026-12-21,PET,Scotland,Scotland,7
+2026-12-21,WUO,England and Wales,East of England,5
+2026-12-21,WUO,England and Wales,London,16
+2026-12-21,WUO,England and Wales,North West,5
+2026-12-21,WUO,England and Wales,South East,6
+2026-12-21,WUO,England and Wales,South West,1
+2026-12-21,WUO,England and Wales,Unknown,12
+2026-12-21,WUO,England and Wales,Wales,2
+2026-12-21,WUO,England and Wales,West Midlands,6
