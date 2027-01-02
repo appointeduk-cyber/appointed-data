@@ -1,6 +1,6 @@
 {
  "method_version": "2.2",
- "updated_utc": "2027-01-01T10:03:02+00:00",
+ "updated_utc": "2027-01-02T09:27:20+00:00",
  "first_week": "2019-12-30",
  "last_complete_week": "2026-12-21",
  "baseline": {
@@ -60,19 +60,19 @@
   "petitions_baseline_4wk_mean": 472.05
  },
  "quality": {
-  "notices": 313254,
+  "notices": 313262,
   "notices_by_code": {
    "2410": 10690,
    "2421": 4,
-   "2441": 121284,
-   "2443": 125035,
+   "2441": 121285,
+   "2443": 125036,
    "2450": 30751,
    "2451": 115,
-   "2452": 17764,
-   "2603": 7611
+   "2452": 17766,
+   "2603": 7615
   },
   "notices_by_edition": {
-   "London": 297026,
+   "London": 297034,
    "Edinburgh": 12738,
    "Belfast": 3490
   },
@@ -92,14 +92,14 @@
    "ADM_duplicates": 133,
    "ADM_events": 10557,
    "ADM_notices": 10690,
-   "CVL_duplicates": 31793,
-   "CVL_events": 124817,
-   "CVL_notices": 156610,
+   "CVL_duplicates": 31794,
+   "CVL_events": 124818,
+   "CVL_notices": 156612,
    "MEMO_AR_events": 4,
    "MEMO_AR_notices": 4,
    "MEMO_DIS_duplicates": 1531,
-   "MEMO_DIS_events": 6080,
-   "MEMO_DIS_notices": 7611,
+   "MEMO_DIS_events": 6084,
+   "MEMO_DIS_notices": 7615,
    "MEMO_REC_events": 0,
    "MEMO_REC_notices": 0,
    "PET_duplicates": 650,
@@ -108,9 +108,9 @@
    "PET_hmrc_unknown": 24116,
    "PET_notices": 30866,
    "WUO_duplicates": 256,
-   "WUO_events": 17508,
-   "WUO_notices": 17764,
-   "office_notices": 57832,
+   "WUO_events": 17510,
+   "WUO_notices": 17766,
+   "office_notices": 57836,
    "office_points": 688,
    "ADM_notices_per_event": 1.013,
    "CVL_notices_per_event": 1.255,
@@ -9397,8 +9397,8 @@
     "rows": 0
    },
    "2441/London": {
-    "gazette_total": 7,
-    "rows": 7
+    "gazette_total": 8,
+    "rows": 8
    },
    "2441/Edinburgh": {
     "gazette_total": 0,
@@ -9409,8 +9409,8 @@
     "rows": 0
    },
    "2443/London": {
-    "gazette_total": 7,
-    "rows": 7
+    "gazette_total": 8,
+    "rows": 8
    },
    "2443/Edinburgh": {
     "gazette_total": 0,
@@ -9445,8 +9445,8 @@
     "rows": 0
    },
    "2452/London": {
-    "gazette_total": 2,
-    "rows": 2
+    "gazette_total": 4,
+    "rows": 4
    },
    "2452/Edinburgh": {
     "gazette_total": 0,
@@ -9457,8 +9457,8 @@
     "rows": 0
    },
    "2603/London": {
-    "gazette_total": 0,
-    "rows": 0
+    "gazette_total": 4,
+    "rows": 4
    },
    "2603/Edinburgh": {
     "gazette_total": 0,
